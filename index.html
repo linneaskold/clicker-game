@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>....-clicker</title>
+        <title>Terra-clicker</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="style.css">
@@ -9,21 +9,91 @@
     </head>
 
 <body>
-    <h1>....-clicker</h1>
+    <div class = "header">
+        <h1>Terra-clicker</h1>
+    </div>
+
     <div class = "game">
-        <div id = "point">
-            <p>Points</p>
-            <p id = "points">0</p>
-            <p>Points per click</p>
-            <p id = "Points per click">1</p>
+        <div id = stats>
+            <p>Terra-stats</p>
+            <table>
+                <tr>
+                  <th>Type</th>
+                  <th>Number</th>
+                  <th>M/</th>
+                </tr>
+                <tr>
+                  <td>Tree</td>
+                  <td><div id = "tree2">0</div></td>
+                  <td><div id = "tree3">0/</div></td>
+                </tr>
+                <tr>
+                  <td>Temperature</td>
+                  <td><div id = "temp2">0</div></td>
+                  <td><div id = "temp3">0/</div></td>
+                </tr>
+                <tr>
+                  <td>Water</td>
+                  <td><div id = "water2">0</div></td>
+                  <td><div id = "water3">0/</div></td>
+                </tr>
+                <tr>
+                  <td>Oxygen</td>
+                  <td><div id = "oxygen">0</div></td>
+                  <td><div id = "oxygen3">0/</div></td>
+                </tr>
+                <tr>
+                  <td>City</td>
+                  <td><div id = "city2">0</div></td>
+                  <td><div id = "city3">0/</div></td>
+                </tr>
+              </table>
+        </div>
 
-        <div id = "stats">
-            <p>Stats</p>
-            
-
+        <div id = "points">
+            <div id = "numberPoints">
+                <p>Terra-points</p>
+                <p id = "points">0</p>
+                <p>Points per click</p>
+                <p id = "pointsPerClick">1</p>
+            </div>
+            <div id="clicker">
+                <button id ="clickerButton">Click me!</button>
+            </div>
+           
 
         </div>
             
+    </div>
+
+    <div class = "upgrades">
+        <p>Uppgrades</p>
+        <table>
+            <tr>
+              <th>Uppgrade</th>
+              <th>Cost</th>
+            </tr>
+            <tr>
+              <td><button id = "treeUpgrade">Tree</button></td style = position: fixed> 
+              <td> <div id = "treeCost">0</div></td>
+            </tr>
+            <tr>
+              <td><button id = "tempUpgrade">Temperature</button></td>
+              <td><div id = "tempCost">0</div></td>
+            </tr>
+            <tr>
+              <td><button id = "waterUpgrade">Water</button></td>
+              <td><div id ="waterCost">0</div></td>
+            </tr>
+            <tr>
+              <td><button id = "oxygenUpgrade">Oxygen</button></td>
+              <td><div id ="oxygenCost">0</div></td>
+            </tr>
+            <tr>
+              <td><button id = "cityUpgrade">City</button></td>
+              <td><div id ="cityCost">0</div></td>
+            </tr>
+          </table>
     </div>
 
 </body>
