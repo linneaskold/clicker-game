@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
-        <title>Terra-clicker</title>
+        <title>Mars-clicker</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="style.css">
@@ -10,12 +10,12 @@
 
 <body>
     <div class = "header">
-        <h1>Terra-clicker</h1>
+        <h1>Mars-clicker</h1>
     </div>
 
     <div class = "game">
         <div id = stats>
-            <p>Terra-stats</p>
+            <p>Mars-stats</p>
             <table>
                 <tr>
                   <th>Type</th>
@@ -52,13 +52,28 @@
 
         <div id = "points">
             <div id = "numberPoints">
-                <p>Terra-points</p>
-                <p id = "points">0</p>
-                <p>Points per click</p>
-                <p id = "pointsPerClick">1</p>
+              <table>
+                <tr>
+                  <td>Mars-points:</td>
+                  <td><div id = "marsPoints">0</div></td>
+                </tr>
+                <tr>
+                  <td>Points per click:</td>
+                  <td><div id = "pointsPerClick">0</div></td>
+                </tr>
+                <tr>
+                  <td>Points per second:</td>
+                  <td><div id = "pointsPerSecond">0</div></td>
+                </tr>
+              </table>
+
+
+                
+    
             </div>
             <div id="clicker">
                 <button id ="clickerButton">Click me!</button>
+                <img src= "C:\Users\linnea.skold\Desktop\clicker-spel\bilder\3D_Mars.png" alt="Clicker" id = "clickerImage">
             </div>
            
 
