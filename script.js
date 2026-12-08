@@ -4,21 +4,27 @@ let PointsPerClick = 1;
 
 
 const scoreText =
-    document.getElementById("score");
+    document.getElementById("marsPoints");
 const clickTarget =
     document.getElementById("clickerButton");
 const PointsPerClickText =
     document.getElementById("pointsPerClick");
+const messagebox =
+    document.getElementById("messagebox");
 
 
 function updateDisplay() {
-    scoreText.textContent = `Score: ${score}`;
-
-    PointsPerClickText.textContent = `PointsPerClick: ${PointsPerClick}`;
+    scoreText.textContent = `${score}`;
+        PointsPerClickText.textContent = `${PointsPerClick}`;
 }
 
 function handleClick() {
     score += PointsPerClick;
+    messagebox.textContent = `+${PointsPerClick} points!`;{
+        setTimeout(() => {
+            messagebox.textContent = "";
+        }, 600);
+    }
     updateDisplay();
 }
 
