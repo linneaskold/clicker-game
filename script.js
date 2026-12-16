@@ -2,21 +2,21 @@
 let score = 0;
 let PointsPerClick = 1;
 
-//nytt
-let upgradeCost = 10;
-let upgradelevel = 0;
+//nya let
+let upgradeCostOxygen = 10;
+let upgradeLevelOxygen = 0;
 
-let upgradeCost2 = 50;
-let upgradelevel2 = 0
+let upgradeCostTemp = 50;
+let upgradeLevelTemp = 0
 
-let upgradeCost3 = 100;
-let upgradelevel3 = 0
+let upgradeCostWater = 100;
+let upgradeLevelWater = 0
 
-let upgradeCost4 = 500;
-let upgradelevel4 = 0
+let upgradeCostTree = 500;
+let upgradeLevelTree = 0
 
-let upgradeCost5 = 2000;
-let upgradelevel5 = 0
+let upgradeCostCity = 2000;
+let upgradeLevelCity = 0
 
 
 const scoreText =
@@ -69,22 +69,22 @@ function updateDisplay() {
     scoreText.textContent = `${score}`;
         PointsPerClickText.textContent = `${PointsPerClick}`;
     
-//nytt
+//gör dem disabled
     clickTarget.scoreText = `${score}`;
         document.getElementById("marsPoints").textContent = `${score}`;
 
-    upgradecost.scoreText = `${upgradeCost}`;
-        document.getElementById("oxygenCost").textContent = `${upgradeCost}`;
-    if (score >= upgradeCost) {
+    upgradeCostOxygen.scoreText = `${upgradeCostOxygen}`;
+        document.getElementById("oxygenCost").textContent = `${upgradeCostOxygen}`;
+    if (score >= upgradeCostOxygen) {
         buyUpgrade.disabled = false;
     }else{
         buyUpgrade.disabled = true;
     }
 
     //temperatur gör den grå och gör den disable
-    upgradeCost2.scoreText = `${upgradeCost2}`;
-        document.getElementById("tempCost").textContent = `${upgradeCost2}`;
-    if (score >= upgradeCost2) {
+    upgradeCostTemp.scoreText = `${upgradeCostTemp}`;
+        document.getElementById("tempCost").textContent = `${upgradeCostTemp}`;
+    if (score >= upgradeCostTemp) {
         buyUpgrade2.disabled = false;
     }else{
         buyUpgrade2.disabled = true;
@@ -92,27 +92,27 @@ function updateDisplay() {
 
 
     //gör water upgrade grå och disable
-    upgradeCost3.scoreText = `${upgradeCost3}`;
-        document.getElementById("waterCost").textContent = `${upgradeCost3}`;
-    if (score >= upgradeCost3) {
+    upgradeCostWater.scoreText = `${upgradeCostWater}`;
+        document.getElementById("waterCost").textContent = `${upgradeCostWater}`;
+    if (score >= upgradeCostWater) {
         buyUpgrade3.disabled = false;
     }else{
         buyUpgrade3.disabled = true;
     }
 
     //gör tree grå och disabled
-    upgradeCost4.scoreText = `${upgradeCost4}`;
-        document.getElementById("treeCost").textContent = `${upgradeCost4}`;
-    if (score >= upgradeCost4) {
+    upgradeCostTree.scoreText = `${upgradeCostTree}`;
+        document.getElementById("treeCost").textContent = `${upgradeCostTree}`;
+    if (score >= upgradeCostTree) {
         buyUpgrade4.disabled = false;
     }else{
         buyUpgrade4.disabled = true;
     }
 
     //gör tree grå och disabled
-    upgradeCost5.scoreText = `${upgradeCost5}`;
-        document.getElementById("cityCost").textContent = `${upgradeCost5}`;
-    if (score >= upgradeCost5) {
+    upgradeCostCity.scoreText = `${upgradeCostCity}`;
+        document.getElementById("cityCost").textContent = `${upgradeCostCity}`;
+    if (score >= upgradeCostCity) {
         buyUpgrade5.disabled = false;
     }else{
         buyUpgrade5.disabled = true;
@@ -123,52 +123,52 @@ function updateDisplay() {
 //gör så att man kan köpa uppgrades
 function BuyUpgrade(){
 
-    if (score >= upgradeCost) {
-        score -= upgradeCost;
-        upgradelevel +=1;
+    if (score >= upgradeCostOxygen) {
+        score -= upgradeCostOxygen;
+        upgradeLevelOxygen +=1;
         PointsPerClick += 1;
-        upgradeCost = Math.floor(upgradeCost * 1.5);
+        upgradeCostOxygen = Math.floor(upgradeCostOxygen * 1.5);
         updateDisplay();
     }else{
         messagebox.textContent = "Not enough points!";
 
     }
 
-    if (score >= upgradeCost2) {
-        score -= upgradeCost2;
-        upgradelevel2 +=1;
+    if (score >= upgradeCostTemp) {
+        score -= upgradeCostTemp;
+        upgradeLevelTemp +=1;
         PointsPerClick += 5;
-        upgradeCost2 = Math.floor(upgradeCost2 * 1.5);
+        upgradeCostTemp = Math.floor(upgradeCostTemp * 1.5);
         updateDisplay();
     }else{
         messagebox.textContent = "Not enough points!";
     }
 
-    if (score >= upgradeCost3) {
-        score -= upgradeCost3;
-        upgradelevel3 +=1;
+    if (score >= upgradeCostWater) {
+        score -= upgradeCostWater;
+        upgradeLevelWater +=1;
         PointsPerClick += 10;
-        upgradeCost3 = Math.floor(upgradeCost3 * 1.5);
+        upgradeCostWater = Math.floor(upgradeCostWater * 1.5);
         updateDisplay();
     }else{
         messagebox.textContent = "Not enough points!";
     }
 
-    if (score >= upgradeCost4) {
-        score -= upgradeCost4;
-        upgradelevel4 +=1;
+    if (score >= upgradeCostTree) {
+        score -= upgradeCostTree;
+        upgradeLevelTree +=1;
         PointsPerClick += 50;
-        upgradeCost4 = Math.floor(upgradeCost4 * 1.5);
+        upgradeCostTree = Math.floor(upgradeCostTree * 1.5);
         updateDisplay();
     }else{
         messagebox.textContent = "Not enough points!";
     }
 
-    if (score >= upgradeCost5) {
-        score -= upgradeCost5;
-        upgradelevel5 +=1;
+    if (score >= upgradeCostCity) {
+        score -= upgradeCostCity;
+        upgradeLevelCity +=1;
         PointsPerClick += 100;
-        upgradeCost5 = Math.floor(upgradeCost5 * 1.5);
+        upgradeCostCity = Math.floor(upgradeCostCity * 1.5);
         updateDisplay();
     }else{
         messagebox.textContent = "Not enough points!";
