@@ -1,9 +1,32 @@
+/*
+margin skappar mellanrum
+background-color byter bakgrundsfärg
+width besämer hur bred den är horizontelt
+height bestämmer höjden, vertikalt
+padding top lägger till mellanrum till den övre delen
+color ändrar färg på texten
+font size ändrar storleken på texten, fonten
+textdecoration: none tar bart decorativa saker från text
+padding generelt lägger till mellanrum
+cursor ändrar hur muspekaren ser ut när man hoverar över något
+postion relative hjälper till så att jag kan flytta elementen up, ner och till sidorna
+text indent används för att lägga till indrag framför texten
+letter spacing används för att öka eller minska mellanrum mellan bokstäver, tecken
+border color ändrar färg på elementets kantlinje
+border radius används för att runda kanter
+border style solid gör en heldragen linje runt ett element
+
+
+*/
+
+/*Dehär är själva kroppen, som är en bild på rymden*/
 body{
     background-image: url('bilder/HuGGeENt6kGyixe3hT9tnY-1200-80.png')
     
 
 }
 
+/*Dehär är rubriken längs up på sidan*/
 .header{
     background-color: #f1f1f1;
     padding: 20px;
@@ -19,6 +42,7 @@ h1{
     top:-40px;
 }
 
+/*Upgradeingsrutan*/
 .upgrades{
     background-color: #f1f1f1;
     text-align: left;
@@ -30,10 +54,12 @@ h1{
     bottom:600px;
 }
 
+
 button:hover{
     cursor: pointer;
 }
 
+/*Poängrutan*/
 .points{
     position: relative;
     left: 500px;
@@ -43,7 +69,7 @@ button:hover{
 
 
 
-
+/*Knappen under marsbilden som man klickar på*/
 #clickerButton{
     position: relative;
     left: 510px;
@@ -54,6 +80,7 @@ button:hover{
 
 }
 
+/*Själva bilden som ligger ovanpå marsknappen*/
 #clickerImage
 {
     position: relative;
@@ -65,7 +92,7 @@ button:hover{
 }
 
 
-
+/*Rutan för stats*/
 #stats{
     position: relative;
     left: 200px;
@@ -75,6 +102,7 @@ button:hover{
     height:180px;   
 }
 
+/*Rutan som står ovanför mars som säger hur många poäng man har*/
 #numberPoints{
     position: relative;
     left: 565px;
@@ -87,6 +115,7 @@ button:hover{
 
 }
 
+
 .messagebox{
     position: relative;
     left: 500px;
@@ -96,6 +125,7 @@ button:hover{
     bottom: 150px;
 }
 
+/*Min orangea messagebox*/
 #message{
     background-color: rgb(244, 171, 119);
     position: relative;
@@ -109,11 +139,13 @@ button:hover{
 
 }
 
+
 #clickerButton:active{
     transform: scale(1.04);
     background-color: white;
 }
 
+/*Upgradeingsknappen för syre*/
 #oxygenUpgrade{
     position: relative;
     width: 230px;
@@ -122,6 +154,7 @@ button:hover{
     font-size: 15px;
 }
 
+/*Upgraderingsknappen för temperatur*/
 #tempUpgrade{
     position: relative;
     width: 230px;
@@ -130,6 +163,7 @@ button:hover{
     font-size: 15px;
 }
 
+/*Upgradeingsknappen för vatten*/
 #waterUpgrade{
     position: relative;
     width: 230px;
@@ -138,6 +172,7 @@ button:hover{
     font-size: 15px;
 }
 
+/*Upgradeingsknappen för träd*/
 #treeUpgrade{
     position: relative;
     width: 230px;
@@ -146,6 +181,7 @@ button:hover{
     font-size: 15px;
 }
 
+/*Upgradeingsknappen för städer*/
 #cityUpgrade{
     position: relative;
     width: 230px;
@@ -154,37 +190,42 @@ button:hover{
     font-size: 15px;
 }
 
+/*Kostnaden för syre*/
 #oxygenCost{
     position: relative;
     left: 15px;
     font-size: 20px;
 }
 
+/*Kostnaden för temperatur*/
 #tempCost{
     position: relative;
     left: 15px;
     font-size: 20px;
 }
 
+/*Kostanden för vatten*/
 #waterCost{
     position: relative;
     left: 15px;
     font-size: 20px;
 }
 
+/*Kostnaden för träd*/
 #treeCost{
     position: relative;
     left: 15px;
     font-size: 20px;
 }
 
+/*Kostnaden för städer*/
 #cityCost{
     position: relative;
     left: 15px;
     font-size: 20px;
 }
 
-
+/*När knapparna är disabled*/
 .disabled {
     background-color: #463e3e;
     color: #666666;
